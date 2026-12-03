@@ -1,0 +1,31 @@
+[01Aug2025 14:32:42.683] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgedatauserdev, --assetIndex, 5, --assetsDir, C:\Users\User\.gradle\caches\forge_gradle\assets, --gameDir, ., --fml.forgeVersion, 47.4.2, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, --mod, flesh_factory_mod, --all, --output, C:\Users\User\Documents\Yuyu\MCModding\forge_create-1.20.1\src\generated\resources, --existing, C:\Users\User\Documents\Yuyu\MCModding\forge_create-1.20.1\src\main\resources]
+[01Aug2025 14:32:42.689] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.12 by Oracle Corporation; OS Windows 11 arch amd64 version 10.0
+[01Aug2025 14:32:42.818] [main/INFO] [net.minecraftforge.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgedatauserdev
+[01Aug2025 14:32:42.877] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/C:/Users/User/.gradle/caches/modules-2/files-2.1/org.spongepowered/mixin/0.8.5/9d1c0c3a304ae6697ecd477218fa61b850bf57fc/mixin-0.8.5.jar%23128!/ Service=ModLauncher Env=CLIENT
+[01Aug2025 14:32:43.178] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\User\.gradle\caches\modules-2\files-2.1\net.minecraftforge\javafmllanguage\1.20.1-47.4.2\69932762bf197a54e59c5beb40e2a796cb7b0344\javafmllanguage-1.20.1-47.4.2.jar is missing mods.toml file
+[01Aug2025 14:32:43.182] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\User\.gradle\caches\modules-2\files-2.1\net.minecraftforge\lowcodelanguage\1.20.1-47.4.2\558f84c8439daeb45b9d72391572781e8d52039f\lowcodelanguage-1.20.1-47.4.2.jar is missing mods.toml file
+[01Aug2025 14:32:43.186] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\User\.gradle\caches\modules-2\files-2.1\net.minecraftforge\mclanguage\1.20.1-47.4.2\b861aade365eff21af88b465e5fb32b643b2db4d\mclanguage-1.20.1-47.4.2.jar is missing mods.toml file
+[01Aug2025 14:32:43.191] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\User\.gradle\caches\modules-2\files-2.1\net.minecraftforge\fmlcore\1.20.1-47.4.2\e64efc556f126e900f6656987f2641f639b7a3e2\fmlcore-1.20.1-47.4.2.jar is missing mods.toml file
+[01Aug2025 14:32:43.311] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.JarInJarDependencyLocator/]: No dependencies to load found. Skipping!
+[01Aug2025 14:32:44.962] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgedatauserdev' with arguments [--gameDir, ., --assetsDir, C:\Users\User\.gradle\caches\forge_gradle\assets, --assetIndex, 5, --mod, flesh_factory_mod, --all, --output, C:\Users\User\Documents\Yuyu\MCModding\forge_create-1.20.1\src\generated\resources, --existing, C:\Users\User\Documents\Yuyu\MCModding\forge_create-1.20.1\src\main\resources]
+[01Aug2025 14:32:45.424] [main/INFO] [net.minecraftforge.data.loading.DatagenModLoader/]: Initializing Data Gatherer for mods [flesh_factory_mod]
+[01Aug2025 14:32:50.060] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Forge mod loading, version 47.4.2, for MC 1.20.1 with MCP 20230612.114412
+[01Aug2025 14:32:50.061] [modloading-worker-0/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: MinecraftForge v47.4.2 Initialized
+[01Aug2025 14:32:50.333] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager...
+[01Aug2025 14:32:50.340] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager took 4.618 ms
+[01Aug2025 14:32:50.786] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/User/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.2_mapped_parchment_2023.09.03-1.20.1/forge-1.20.1-47.4.2_mapped_parchment_2023.09.03-1.20.1-recomp.jar%23191!/assets/.mcassetsroot' uses unexpected schema
+[01Aug2025 14:32:50.786] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/User/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.2_mapped_parchment_2023.09.03-1.20.1/forge-1.20.1-47.4.2_mapped_parchment_2023.09.03-1.20.1-recomp.jar%23191!/data/.mcassetsroot' uses unexpected schema
+[01Aug2025 14:32:50.957] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Recipes
+[01Aug2025 14:32:50.993] [main/INFO] [net.minecraft.data.DataGenerator/]: Recipes finished after 34 ms
+[01Aug2025 14:32:50.993] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Loot Tables
+[01Aug2025 14:32:51.054] [main/INFO] [net.minecraft.data.DataGenerator/]: Loot Tables finished after 59 ms
+[01Aug2025 14:32:51.054] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Block States: flesh_factory_mod
+[01Aug2025 14:32:51.175] [main/INFO] [net.minecraft.data.DataGenerator/]: Block States: flesh_factory_mod finished after 120 ms
+[01Aug2025 14:32:51.175] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Item Models: flesh_factory_mod
+[01Aug2025 14:32:51.176] [main/INFO] [net.minecraft.data.DataGenerator/]: Item Models: flesh_factory_mod finished after 1 ms
+[01Aug2025 14:32:51.176] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Tags for minecraft:block mod id flesh_factory_mod
+[01Aug2025 14:32:51.187] [main/INFO] [net.minecraft.data.DataGenerator/]: Tags for minecraft:block mod id flesh_factory_mod finished after 9 ms
+[01Aug2025 14:32:51.187] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Tags for minecraft:item mod id flesh_factory_mod
+[01Aug2025 14:32:51.188] [main/INFO] [net.minecraft.data.DataGenerator/]: Tags for minecraft:item mod id flesh_factory_mod finished after 0 ms
+[01Aug2025 14:32:51.188] [main/INFO] [net.minecraft.data.DataGenerator/]: All providers took: 230 ms
+[01Aug2025 14:32:51.195] [main/INFO] [net.minecraft.data.HashCache/]: Caching: total files: 24, old count: 23, new count: 25, removed stale: 0, written: 1

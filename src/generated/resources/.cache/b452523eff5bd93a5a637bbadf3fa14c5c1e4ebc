@@ -1,0 +1,4 @@
+// 1.20.1	2025-07-17T21:41:00.3659634	Tags for minecraft:block mod id flesh_factory_mod
+a57c53b1d777d8d81845c9af7def6e6cfd4be456 data/flesh_factory_mod/tags/blocks/virus.json
+a57c53b1d777d8d81845c9af7def6e6cfd4be456 data/minecraft/tags/blocks/mineable/pickaxe.json
+a57c53b1d777d8d81845c9af7def6e6cfd4be456 data/minecraft/tags/blocks/needs_iron_tool.json

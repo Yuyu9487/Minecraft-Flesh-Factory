@@ -1,0 +1,6 @@
+// 1.20.1	2025-07-29T16:40:36.0978226	Loot Tables
+b7773da9ecd2d7f5e56efd8252d7a5754017c27d data/flesh_factory_mod/loot_tables/blocks/flesh_chewer.json
+525681050b2507b9d7924f2e6435cee2a4672e11 data/flesh_factory_mod/loot_tables/blocks/flesh_digester.json
+a59ee405e3aa335f5a59cac4bd1c53831da60908 data/flesh_factory_mod/loot_tables/blocks/flesh_mortar.json
+ec0c317cb2a70ae74d18701fba822b30067c09ea data/flesh_factory_mod/loot_tables/blocks/flesh_storage.json
+c5ecb6da1060f18a3d61873ec816a6db4e8b2f3e data/flesh_factory_mod/loot_tables/blocks/virus_block.json

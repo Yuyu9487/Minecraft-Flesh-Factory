@@ -1,8 +1,10 @@
-package net.yuyu.createTestMod;
+package net.yuyu.FleshFactoryMod;
 
 import com.mojang.logging.LogUtils;
 import net.minecraft.client.Minecraft;
-import net.minecraft.world.level.block.Blocks;
+import net.minecraft.client.renderer.blockentity.BlockEntityRenderers;
+import net.minecraft.client.renderer.entity.EntityRenderers;
+import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.event.BuildCreativeModeTabContentsEvent;
@@ -10,24 +12,40 @@ import net.minecraftforge.event.server.ServerStartingEvent;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
-import net.minecraftforge.fml.config.ModConfig;
 import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
 import net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
-import net.minecraftforge.registries.ForgeRegistries;
+import net.yuyu.FleshFactoryMod.block.ModBlocks;
+import net.yuyu.FleshFactoryMod.block.entity.ModBlockEntities;
+import net.yuyu.FleshFactoryMod.block.renderer.FleshChewerEntityRenderer;
+import net.yuyu.FleshFactoryMod.block.renderer.FleshMortarEntityRenderer;
+import net.yuyu.FleshFactoryMod.entity.ModEntities;
+import net.yuyu.FleshFactoryMod.entity.renderer.FleshBombEntityRenderer;
+import net.yuyu.FleshFactoryMod.entity.renderer.LivingFleshRenderer;
+import net.yuyu.FleshFactoryMod.item.ModCreativeModTabs;
+import net.yuyu.FleshFactoryMod.item.ModItems;
 import org.slf4j.Logger;
 
-@Mod(CreateTestMod.MOD_ID)
-public class CreateTestMod
+@Mod(FleshFactoryMod.MOD_ID)
+public class FleshFactoryMod
 {
     // Define mod id in a common place for everything to reference
-    public static final String MOD_ID = "create_test_mod";
+    public static final String MOD_ID = "flesh_factory_mod";
     // Directly reference a slf4j logger
     private static final Logger LOGGER = LogUtils.getLogger();
 
-    public CreateTestMod(FMLJavaModLoadingContext context)
+    public FleshFactoryMod(FMLJavaModLoadingContext context)
     {
         IEventBus modEventBus = context.getModEventBus();
+
+        ModCreativeModTabs.register(modEventBus);
+
+        ModItems.register(modEventBus);
+        ModBlocks.register(modEventBus);
+
+        ModBlockEntities.regiter(modEventBus);
+        ModEntities.register(modEventBus);
+
         modEventBus.addListener(this::commonSetup);
         MinecraftForge.EVENT_BUS.register(this);
         modEventBus.addListener(this::addCreative);
@@ -35,11 +53,16 @@ public class CreateTestMod
 
     private void commonSetup(final FMLCommonSetupEvent event)
     {
+
     }
 
     // Add the example block item to the building blocks tab
     private void addCreative(BuildCreativeModeTabContentsEvent event)
     {
+        if(event.getTabKey() == CreativeModeTabs.INGREDIENTS)
+        {
+            event.accept(ModItems.FLESH_BOMB);
+        }
     }
 
     // You can use SubscribeEvent and let the Event Bus discover methods to call
@@ -60,6 +83,11 @@ public class CreateTestMod
             // Some client setup code
             LOGGER.info("HELLO FROM CLIENT SETUP");
             LOGGER.info("MINECRAFT NAME >> {}", Minecraft.getInstance().getUser().getName());
+
+            EntityRenderers.register(ModEntities.FLESH_BOMB.get(), FleshBombEntityRenderer::new);
+            EntityRenderers.register(ModEntities.LIVING_FLESH.get(), LivingFleshRenderer::new);
+            BlockEntityRenderers.register(ModBlockEntities.FLESH_MORTAR_BE.get(), FleshMortarEntityRenderer::new);
+            BlockEntityRenderers.register(ModBlockEntities.FLESH_CHEWER_BE.get(), FleshChewerEntityRenderer::new);
         }
     }
 }

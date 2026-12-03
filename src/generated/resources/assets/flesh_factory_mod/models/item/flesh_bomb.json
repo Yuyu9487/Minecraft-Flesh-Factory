@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "flesh_factory_mod:item/flesh_bomb"
+  }
+}
